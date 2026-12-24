@@ -1,16 +1,17 @@
-## Hi there 👋
+# Howdy, I'm DanielAllison27162
 
-<!--
-**DanielAllison27162/DanielAllison27162** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst. Just building things.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- PHP
+- Perl
+- Swift
+- Python & PyTorch
+- Python & pandas
+- C++ & Python
+- 🔭 Currently building a weekend experiment
+- 📍 Based in Nantes, France
+- 💬 Ask me about web performance
+- 🌱 Learning Hungarian and Bulgarian
+- CLI design
+- CSS
+- type systems
